@@ -1,0 +1,5 @@
+pyfingerprint
+gspread
+google-auth
+RPLCD
+smbus2
